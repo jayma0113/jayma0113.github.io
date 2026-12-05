@@ -7,7 +7,7 @@ const projectsContainer = document.querySelector('.projects');
 renderProjects(latestProjects, projectsContainer, 'h3');
 
 // Step 3: GitHub profile stats
-const githubData = await fetchGitHubData('jam0113');
+const githubData = await fetchGitHubData('jayma0113');
 const profileStats = document.querySelector('#profile-stats');
 
 if (profileStats && githubData) {

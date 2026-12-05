@@ -18,13 +18,13 @@ let pages = [
   { url: 'contact/', title: 'Contact' },
   { url: 'resume/', title: 'Resume' },
   { url: 'meta/', title: 'Meta' },
-  { url: 'https://github.com/jam0113', title: 'GitHub' },
+  { url: 'https://github.com/jayma0113', title: 'GitHub' },
 ];
 
 const BASE_PATH =
   location.hostname === 'localhost' || location.hostname === '127.0.0.1'
     ? '/' // Local server
-    : '/DSC106_lab1/'; // GitHub Pages repo name
+    : '/'; // User site at jayma0113.github.io
 
 let nav = document.createElement('nav');
 document.body.prepend(nav);

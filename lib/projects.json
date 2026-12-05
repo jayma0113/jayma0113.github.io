@@ -1,5 +1,15 @@
 [
   {
+    "title": "Real-Time Acoustic Drone Localization (RelaJet)",
+    "year": "2026",
+    "description": "ML research internship project at RelaJet. Built an end-to-end PyTorch localization system for a custom seven-microphone array, evolving from CNN direction regression to 64×128 spherical heatmaps and live 0/1/2-source detection from STFT magnitude and inter-channel phase features. Trained on 1.2M physics-simulated scenes per run, cut false alarms per scene from 0.318 to 0.277 on a fresh 2,000-scene simulation set, and ran live seven-channel USB inference at 16.3 ms median CPU time in a PyQtGraph interface."
+  },
+  {
+    "title": "DataHacks 2026: Simplified Quant Trading",
+    "year": "2026",
+    "description": "3rd Place, Economics Track. Co-developed a crypto prediction-market trading model with two teammates (regression-slope momentum, volatility-adjusted thresholds, order-book imbalance, YES/NO arbitrage); Optuna tuning over 40+ backtests reached +24.5% P&L and a 9.45 Sharpe on a 178-hour training backtest. Solely built a no-code FastAPI and Next.js web app where users tune strategy parameters, run backtests on demand, and see P&L, Sharpe, drawdown, and portfolio charts."
+  },
+  {
     "title": "Bikewatching",
     "year": "2026",
     "url": "https://jam0113.github.io/bikewatching/",
@@ -7,24 +17,20 @@
     "description": "An interactive Mapbox and D3 map of about 260,000 Bluebikes trips in Boston and Cambridge from March 2024. Circle size shows each station's traffic, color shows whether more trips start or end there, and a time-of-day slider filters the trips."
   },
   {
-    "title": "DataHacks 2026: Simplified Quant Trading",
+    "title": "Recipe Rating Prediction",
     "year": "2026",
-    "description": "3rd Place, Economics Track. Co-developed a crypto prediction-market trading model using momentum, volatility-adjusted thresholds, order-book imbalance, and arbitrage; Optuna tuning over 40+ backtests reached +24.5% P&L and a 9.45 Sharpe on 178 hours of training data. Solely built a no-code FastAPI and Next.js web app for tuning strategies and running backtests."
+    "description": "Are healthier recipes rated differently on Food.com? Merged 83,782 recipes with 731,927 user interactions, used a permutation test to find a statistically significant but very small rating difference, and built a logistic regression classifier with engineered and TF-IDF features to predict 5-star recipes, with a fairness test across preparation times."
+  },
+  {
+    "title": "Donkeycar Night-to-Day Generalization",
+    "year": "2026",
+    "description": "A DSC 190 project testing whether a self-driving RC car's steering model trained on nighttime footage can generalize to daytime. Extended a Donkeycar fork's image augmentation pipeline with gamma, HSV, sharpening, brightness, overexposure, and shadow effects.",
+    "url": "https://github.com/jayma0113/UCSD-DSC190-SUMMER_I-Final_Project-Team_8"
   },
   {
     "title": "Personal Portfolio Website",
     "year": "2026",
     "description": "A responsive personal website built across the DSC 106 labs with HTML, CSS grid and flexbox, a JavaScript-generated navigation bar, a persistent dark mode switch, and project data loaded from JSON."
-  },
-  {
-    "title": "Donkeycar Night-to-Day Generalization",
-    "year": "2026",
-    "description": "A DSC 190 project testing whether a self-driving RC car's steering model trained on nighttime footage can generalize to daytime. Extended a Donkeycar fork's image augmentation pipeline with gamma, HSV, sharpening, brightness, overexposure, and shadow effects."
-  },
-  {
-    "title": "Recipe Rating Prediction",
-    "year": "2026",
-    "description": "Are healthier recipes rated differently on Food.com? Merged 83,782 recipes with 731,927 user interactions, used a permutation test to find a statistically significant but very small rating difference, and built a logistic regression classifier with engineered and TF-IDF features to predict 5-star recipes, with a fairness test across preparation times."
   },
   {
     "title": "Blockography.AI",
@@ -37,19 +43,9 @@
     "description": "An AI-driven mental health web app built with Python, Flask, and NLP at DataOrbit 2025. Collected Reddit data with the PRAW API, integrated generative AI for contextual responses, and built a Tableau dashboard of sentiment and severity trends."
   },
   {
-    "title": "Collision Event Analysis Pipeline",
+    "title": "Collision Event Analysis & Detector Simulation (Academia Sinica)",
     "year": "2025",
-    "description": "Data-analysis pipelines in C++ and ROOT at the Institute of Physics, Academia Sinica, processing 0.5 to 1 million simulated collision events with statistical fitting, background filtering, and feature extraction."
-  },
-  {
-    "title": "Configurable Detector Simulation",
-    "year": "2025",
-    "description": "A configurable particle detector simulation used to generate machine learning training data and run efficiency studies. Findings were presented in a research poster session."
-  },
-  {
-    "title": "TSA Event Records System",
-    "year": "2024",
-    "description": "Organized event registration forms, participant records, attendance data, and meeting notes for the UCSB Taiwanese Student Association to support event planning and decision-making."
+    "description": "Research internship at the Institute of Physics, Academia Sinica. Built C++/ROOT analysis pipelines for 0.5 to 1 million simulated collision events with statistical fitting, background filtering, and feature extraction, and developed a configurable detector simulation for synthetic ML datasets and efficiency studies. Presented the findings in a research poster session."
   },
   {
     "title": "Reball",
@@ -57,13 +53,8 @@
     "description": "Cofounded a startup that recycled used basketballs into eco-friendly consumer products. Designed the recycling system and a backpack prototype, and led outreach with schools and sponsors."
   },
   {
-    "title": "Dermatoscope Market Analysis",
+    "title": "Dermatoscope Market & OCT Test Data (Apollo Medical Optics)",
     "year": "2022",
-    "description": "Analyzed dermatoscope industry reports at Apollo Medical Optics to identify market trends and competitive positioning, and prepared analysis summaries for leadership review."
-  },
-  {
-    "title": "OCT Imaging Test Data",
-    "year": "2022",
-    "description": "Organized optical testing data from OCT imaging systems and created structured documentation workflows for experimental data."
+    "description": "Data analyst internship. Analyzed dermatoscope industry reports and synthesized competitive, market, and experimental findings into presentation-ready materials for leadership, and organized OCT optical-testing and Holey Fiber polish data into structured documentation workflows."
   }
 ]
